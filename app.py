@@ -844,14 +844,69 @@ elif page == "AI Roadmap":
         )
 
     
-        roadmap = [
-            "Understand the fundamentals",
-            "Learn important concepts",
-            "Practise with small exercises",
-            "Build a beginner project",
-            "Build an advanced project",
-            "Create a portfolio and showcase your work"
-        ]
+     
+        goal_lower = st.session_state.roadmap_goal.lower()
+
+        if "ui/ux" in goal_lower or "design" in goal_lower or "figma" in goal_lower:
+            roadmap = [
+                "Learn UI/UX design fundamentals and design thinking",
+                "Study colour theory, typography and visual hierarchy",
+                "Learn Figma basics and explore its design tools",
+                "Create wireframes for a mobile application",
+                "Design interactive prototypes and test usability",
+                "Build a complete UI/UX portfolio with case studies"
+            ]
+
+        elif "python" in goal_lower:
+            roadmap = [
+                "Learn Python syntax, variables and data types",
+                "Understand conditions, loops and operators",
+                "Practise functions, lists and dictionaries",
+                "Learn file handling and error handling",
+                "Build a practical Python project",
+                "Publish your project and document it in GitHub"
+            ]
+
+        elif "web" in goal_lower:
+            roadmap = [
+                "Learn how websites work and HTML fundamentals",
+                "Study CSS, layouts and responsive design",
+                "Learn JavaScript fundamentals",
+                "Build interactive web pages",
+                "Create a complete responsive website",
+                "Publish your website and add it to your portfolio"
+            ]
+
+        elif "data science" in goal_lower or "data analytics" in goal_lower:
+            roadmap = [
+                "Understand data analysis and basic statistics",
+                "Learn Python fundamentals for data analysis",
+                "Practise NumPy and Pandas",
+                "Learn data visualisation with charts",
+                "Analyse a real-world dataset",
+                "Publish a data analysis project in your portfolio"
+            ]
+
+        elif "cyber" in goal_lower:
+            roadmap = [
+                "Learn computer networks and internet fundamentals",
+                "Understand operating systems and Linux basics",
+                "Study cybersecurity principles and terminology",
+                "Explore safe security and privacy practices",
+                "Complete beginner-friendly defensive security labs",
+                "Document your learning and build a portfolio"
+            ]
+
+        else:
+            roadmap = [
+                "Understand the fundamentals of your chosen subject",
+                "Learn the essential concepts and terminology",
+                "Practise with beginner-friendly exercises",
+                "Build your first practical project",
+                "Improve your skills through a larger project",
+                "Create a portfolio and showcase your work"
+            ]
+
 
         st.markdown("### 📍 Your Learning Milestones")
 
